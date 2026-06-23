@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – TickNova</title>
+  <style>
+    :root {
+      --accent: #6750A4;
+      --accent-light: #EADDFF;
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --text: #1C1B1F;
+      --text-muted: #49454F;
+      --border: #E0D9F0;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --surface: #1E1E2E;
+        --text: #E6E1E5;
+        --text-muted: #CAC4D0;
+        --border: #2A2A4A;
+        --accent-light: #2D2040;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--accent);
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+
+    header .icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 28px;
+    }
+
+    header h1 {
+      color: #FFFFFF;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    header p {
+      color: rgba(255,255,255,0.8);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+
+    .intro-card {
+      background: var(--accent-light);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 36px;
+    }
+
+    .intro-card p {
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    section h2 .dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    section p, section li {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    section ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    section ul li {
+      margin-bottom: 6px;
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 28px 0;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+
+    .highlight-box p {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .badge {
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 22px; }
+      main { padding: 28px 16px 48px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="icon">⏱</div>
+  <h1>Privacy Policy</h1>
+  <p>TickNova &mdash; Last updated:23 June 2026</p>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    <p>TickNova is a simple stopwatch and focus timer app. This policy explains how the app handles your information. The short version: it does not collect, store, or transmit any personal data.</p>
+  </div>
+
+  <section>
+    <h2><span class="dot"></span>Information We Collect</h2>
+    <p>TickNova does not collect any personal information. The app does not ask for your name, email address, location, or any other identifying information.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Data Stored on Your Device</h2>
+    <p>The app saves a small amount of data locally on your device using Android's SharedPreferences system. This includes:</p>
+    <ul>
+      <li>The number of focus sessions you have completed</li>
+      <li>Your total accumulated focus time in minutes</li>
+    </ul>
+    <p style="margin-top:10px;">This data never leaves your device. It is not uploaded, synced, or shared anywhere.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Internet Access</h2>
+    <p>TickNova does not use the internet. No network permission is declared in the app. The app works entirely offline.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Third-Party Services</h2>
+    <p>TickNova does not use any third-party SDKs, analytics libraries, advertising networks, or crash reporting services. There are no third parties involved in any aspect of the app.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Permissions</h2>
+    <p>TickNova requests no Android permissions. It does not access your camera, microphone, contacts, storage, location, or any other device feature beyond basic screen rendering.</p>
+    <div class="highlight-box">
+      <div class="badge-row">
+        <span class="badge">No Internet</span>
+        <span class="badge">No Camera</span>
+        <span class="badge">No Microphone</span>
+        <span class="badge">No Location</span>
+        <span class="badge">No Contacts</span>
+        <span class="badge">No Storage</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Children's Privacy</h2>
+    <p>TickNova does not collect data from anyone, including children. The app is safe for all ages and complies with applicable children's privacy regulations.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Advertising</h2>
+    <p>TickNova contains no advertisements of any kind. There are no banner ads, interstitials, rewarded ads, or sponsored content.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Account or Login</h2>
+    <p>TickNova does not require an account and does not support login. No account creation or sign-in is needed at any point.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Data Deletion</h2>
+    <p>Since all data is stored locally on your device, you can delete it at any time by uninstalling the app or clearing app data from your device's Settings under Apps.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Changes to This Policy</h2>
+    <p>If this policy is updated in the future, the revised version will be published here with an updated date. Significant changes will also be noted in the app's release notes on Google Play.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2><span class="dot"></span>Contact</h2>
+    <p>If you have any questions about this privacy policy, you may reach out via the developer contact listed on the Google Play Store page for TickNova.</p>
+  </section>
+
+</main>
+
+<footer>
+  &copy TickNova &mdash; All rights reserved
+</footer>
+
+</body>
+</html>
